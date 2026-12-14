@@ -1,0 +1,99 @@
+{
+  "name": "open-settlements",
+  "title": "Class Action Hero Open Settlements Dataset",
+  "description": "Every open US class action settlement currently accepting claims: settlement name, total fund, filing deadline, eligibility, proof required, claims administrator, court, case number and the official claim site. Published by Class Action Hero and refreshed every 4 hours. Fund figures are total settlement funds, never per person payout estimates. Snapshot of December 14, 2026: 341 open settlements, $6.11B in published settlement funds. The live dataset is continuously updated at https://classactionhero.app/api/ and a versioned snapshot carries DOI 10.5281/zenodo.23463525.",
+  "keywords": [
+    "class action",
+    "settlements",
+    "consumer rights",
+    "legal",
+    "united states",
+    "open data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Class Action Hero",
+      "path": "https://classactionhero.app/api/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "open-settlements",
+      "path": "data/open-settlements.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "fund",
+            "type": "string"
+          },
+          {
+            "name": "fund_usd",
+            "type": "number"
+          },
+          {
+            "name": "deadline",
+            "type": "date"
+          },
+          {
+            "name": "eligibility",
+            "type": "string"
+          },
+          {
+            "name": "proof_required",
+            "type": "string"
+          },
+          {
+            "name": "administrator",
+            "type": "string"
+          },
+          {
+            "name": "court",
+            "type": "string"
+          },
+          {
+            "name": "case_number",
+            "type": "string"
+          },
+          {
+            "name": "official_claim_site",
+            "type": "string"
+          },
+          {
+            "name": "listing_url",
+            "type": "string"
+          },
+          {
+            "name": "states",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "date_added",
+            "type": "string"
+          },
+          {
+            "name": "last_verified",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
