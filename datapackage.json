@@ -1,7 +1,7 @@
 {
   "name": "open-settlements",
   "title": "Class Action Hero Open Settlements Dataset",
-  "description": "Every open US class action settlement currently accepting claims: settlement name, total fund, filing deadline, eligibility, proof required, claims administrator, court, case number and the official claim site. Published by Class Action Hero and refreshed every 4 hours. Fund figures are total settlement funds, never per person payout estimates. Snapshot of December 14, 2026: 341 open settlements, $6.11B in published settlement funds. The live dataset is continuously updated at https://classactionhero.app/api/ and a versioned snapshot carries DOI 10.5281/zenodo.23463525.",
+  "description": "Every open US class action settlement currently accepting claims: settlement name, total fund, filing deadline, eligibility, proof required, claims administrator, court, case number and the official claim site. Published by Class Action Hero. Snapshot of December 19, 2026: 333 open settlements, $6.11B in published settlement funds. The live dataset is refreshed several times a day at https://classactionhero.app/api/ and a versioned snapshot carries DOI 10.5281/zenodo.23463525. Fund figures are total settlement funds, never per person payout estimates.",
   "keywords": [
     "class action",
     "settlements",
@@ -26,7 +26,7 @@
   "resources": [
     {
       "name": "open-settlements",
-      "path": "data/open-settlements.csv",
+      "path": "open-settlements.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
@@ -95,5 +95,8 @@
         ]
       }
     }
-  ]
+  ],
+  "version": "2026-12-19",
+  "created": "2026-12-19",
+  "homepage": "https://classactionhero.app/api/"
 }
